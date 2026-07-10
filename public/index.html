@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Mini Social Media</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+     NAVBAR
+============================ -->
+
+<nav>
+
+    <div class="logo">
+        Mini Social Media
+    </div>
+
+    <div class="nav-right">
+
+        <input
+            type="text"
+            id="searchUser"
+            placeholder="Search Users..."
+        >
+
+        <button id="logoutBtn">
+            Logout
+        </button>
+
+    </div>
+
+</nav>
+
+
+<!-- ===========================
+     MAIN CONTAINER
+============================ -->
+
+<div class="main-container">
+
+    <!-- ===========================
+         LEFT SIDEBAR
+    ============================ -->
+
+    <div class="left-sidebar">
+
+        <img
+            id="profileImage"
+            src="https://via.placeholder.com/150"
+            class="profile-image"
+        >
+
+        <h2 id="username">
+            Loading...
+        </h2>
+
+        <p id="bio">
+            Welcome to Mini Social Media
+        </p>
+
+        <hr>
+
+        <p>
+            <strong>Followers:</strong>
+            <span id="followersCount">0</span>
+        </p>
+
+        <p>
+            <strong>Following:</strong>
+            <span id="followingCount">0</span>
+        </p>
+
+        <button
+            onclick="window.location='profile.html'">
+            Edit Profile
+        </button>
+
+    </div>
+
+
+    <!-- ===========================
+         CENTER CONTENT
+    ============================ -->
+
+    <div class="feed">
+
+        <!-- Create Post -->
+
+        <div class="create-post">
+
+            <h2>Create Post</h2>
+
+            <textarea
+                id="postContent"
+                rows="5"
+                placeholder="What's on your mind?"
+            ></textarea>
+
+            <input
+                type="file"
+                id="postImage"
+                accept="image/*"
+            >
+
+            <button id="postBtn">
+                Post
+            </button>
+
+        </div>
+
+        <!-- Feed -->
+
+        <div id="postsContainer">
+
+            <!-- Posts will be loaded here -->
+
+        </div>
+
+    </div>
+
+
+    <!-- ===========================
+         RIGHT SIDEBAR
+    ============================ -->
+
+    <div class="right-sidebar">
+
+        <h2>Users</h2>
+
+        <div id="usersList">
+
+            <!-- Users Loaded Here -->
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===========================
+     POST TEMPLATE
+============================ -->
+
+<template id="postTemplate">
+
+<div class="post">
+
+    <div class="post-header">
+
+        <img
+            class="post-profile"
+            src=""
+        >
+
+        <div>
+
+            <h3 class="post-username"></h3>
+
+            <small class="post-date"></small>
+
+        </div>
+
+    </div>
+
+    <p class="post-content"></p>
+
+    <img
+        class="post-image"
+        style="display:none;"
+    >
+
+    <div class="post-actions">
+
+        <button class="likeBtn">
+            ❤️ Like
+        </button>
+
+        <button class="commentBtn">
+            💬 Comment
+        </button>
+
+        <button class="deleteBtn">
+            🗑 Delete
+        </button>
+
+    </div>
+        <div class="likes-section">
+
+        <span class="likesCount">
+            ❤️ 0 Likes
+        </span>
+
+        <span class="commentsCount">
+            💬 0 Comments
+        </span>
+
+    </div>
+
+    <!-- ===========================
+         COMMENTS
+    ============================ -->
+
+    <div class="comments-section">
+
+        <div class="comments-list">
+
+        </div>
+
+        <div class="add-comment">
+
+            <input
+                type="text"
+                class="commentInput"
+                placeholder="Write a comment..."
+            >
+
+            <button class="sendCommentBtn">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</template>
+
+<!-- ===========================
+     LOADING MESSAGE
+============================ -->
+
+<div id="loading" style="display:none; text-align:center; margin:20px;">
+
+    Loading...
+
+</div>
+
+<!-- ===========================
+     JAVASCRIPT
+============================ -->
+
+<script src="js/home.js"></script>
+
+</body>
+
+</html>

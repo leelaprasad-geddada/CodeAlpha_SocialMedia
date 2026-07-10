@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile - Mini Social Media</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">Mini Social Media</div>
+
+    <button onclick="window.location='index.html'">
+        Home
+    </button>
+
+</nav>
+
+
+<div class="profile-container">
+
+    <div class="profile-card">
+
+        <img id="profilePic" src="https://via.placeholder.com/150" />
+
+        <input type="file" id="profileImageInput">
+
+        <button id="uploadBtn">Upload Picture</button>
+
+        <h2 id="profileUsername">Loading...</h2>
+
+        <textarea id="bio" placeholder="Write your bio..."></textarea>
+
+        <button id="saveProfileBtn">Save Profile</button>
+
+        <div class="stats">
+
+            <p>
+                Followers: <span id="followers">0</span>
+            </p>
+
+            <p>
+                Following: <span id="following">0</span>
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="my-posts">
+
+        <h2>My Posts</h2>
+
+        <div id="myPostsContainer"></div>
+
+    </div>
+
+</div>
+
+
+<script src="js/profile.js"></script>
+
+</body>
+
+</html>
